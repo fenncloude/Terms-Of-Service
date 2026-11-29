@@ -43,7 +43,7 @@
 <p>To the extent the law allows, we are not liable for indirect, incidental or consequential losses, or for any loss of channels, events, data or community activity, that result from using the Bot. Our total liability for any claim is limited to the amount you paid to use the Bot, which is nothing because it is free. Nothing in these Terms limits rights you have by law that cannot be limited.</p>
 
 <h2>10. Privacy</h2>
-<p>How the Bot handles data is explained in the <a href="privacy.html">Privacy Policy</a>.</p>
+<p>How the Bot handles data is explained in the <a href="https://github.com/fenncloude/Privacy-Policy">Privacy Policy</a>.</p>
 
 <h2>11. Changes to these Terms</h2>
 <p>We may update these Terms from time to time. When we do, we will change the effective date at the top of this page. If you keep using the Bot after a change, you accept the updated Terms.</p>
