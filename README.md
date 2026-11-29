@@ -1,15 +1,11 @@
 <body>
 <main>
-<nav aria-label="Legal pages">
-<a href="terms.html" aria-current="page">Terms of Service</a>
-<a href="privacy.html">Privacy Policy</a>
-</nav>
 
 <h1>Terms of Service</h1>
-<p class="meta">The King’s Codex &middot; Effective 29 November 2026</p>
+<p class="meta">The Assistant &middot; Effective 29 November 2026</p>
 
 <h2>1. Agreement</h2>
-<p>By adding The King’s Codex (“the Bot”) to a server or using any of its commands, you agree to these Terms. If you don’t agree, remove the Bot from your server and stop using it. The Bot is operated by dukefenn_ on Discord (“we”, “us”).</p>
+<p>By adding The Assistant (“the Bot”) to a server or using any of its commands, you agree to these Terms. If you don’t agree, remove the Bot from your server and stop using it. The Bot is operated by dukefenn_ on Discord (“we”, “us”).</p>
 
 <h2>2. What the Bot does</h2>
 <p>The Bot is a free utility for Rise of Kingdoms communities. It can:</p>
@@ -53,9 +49,9 @@
 <p>We may update these Terms from time to time. When we do, we will change the effective date at the top of this page. If you keep using the Bot after a change, you accept the updated Terms.</p>
 
 <h2>12. Contact</h2>
-<p>Questions about these Terms? Message dukefenn_ on Discord, or join the support server: <mark>[SUPPORT SERVER LINK]</mark></p>
+<p>Questions about these Terms? Message dukefenn_ on Discord, or join the support server: <mark>[Not Available Yet]</mark></p>
 
-<footer>The King’s Codex is an independent Discord bot and is not affiliated with or endorsed by Discord Inc. or the publisher of Rise of Kingdoms.</footer>
+<footer>The Assistant is an independent Discord bot and is not affiliated with or endorsed by Discord Inc. or the publisher of Rise of Kingdoms.</footer>
 </main>
 </body>
 </html>
