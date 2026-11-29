@@ -5,7 +5,7 @@
 <p class="meta">The Assistant &middot; Effective 29 November 2026</p>
 
 <h2>1. Agreement</h2>
-<p>By adding The Assistant (“the Bot”) to a server or using any of its commands, you agree to these Terms. If you don’t agree, remove the Bot from your server and stop using it. The Bot is operated by dukefenn_ on Discord (“we”, “us”).</p>
+<p>By adding The Assistant (“the Bot”) to a server or using any of its commands, you agree to these Terms. If you don’t agree, remove the Bot from your server and stop using it. The Bot is operated by dukefenn_ on Discord.</p>
 
 <h2>2. What the Bot does</h2>
 <p>The Bot is a free utility for Rise of Kingdoms communities. It can:</p>
